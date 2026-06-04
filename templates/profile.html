@@ -1,0 +1,33 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<div class="profile-container">
+
+<h2>User Profile</h2>
+
+<div class="profile-card">
+
+<label>Username</label>
+
+<input id="new_username" placeholder="New username">
+
+<button onclick="changeUsername()">Update Username</button>
+
+</div>
+
+<div class="profile-card">
+
+<label>New Password</label>
+
+<input id="new_password" type="password">
+
+<button onclick="changePassword()">Update Password</button>
+
+</div>
+
+</div>
+
+<script src="/static/js/profile.js"></script>
+
+{% endblock %}
